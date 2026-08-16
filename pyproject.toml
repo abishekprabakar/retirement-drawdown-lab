@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retirement-drawdown-lab"
+version = "0.1.0"
+description = "Monte Carlo retirement drawdown, guardrail spending rules and safe-withdrawal-rate solving, in dependency-free Python"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Abishek Prabakar" }]
+keywords = [
+    "retirement",
+    "monte-carlo",
+    "safe-withdrawal-rate",
+    "personal-finance",
+    "sequence-risk",
+    "guyton-klinger",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/abishekprabakar/retirement-drawdown-lab"
+Issues = "https://github.com/abishekprabakar/retirement-drawdown-lab/issues"
+
+[project.scripts]
+drawdown = "drawdown.cli:main"
+
+[tool.setuptools]
+packages = ["drawdown"]
